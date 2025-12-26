@@ -6,7 +6,7 @@ interface Employee {
     name: string,
     desc : string,
 }
-
+//This combines the data types of Manager and Employee
 type t = Manager & Employee;
 
 let obj : t = {

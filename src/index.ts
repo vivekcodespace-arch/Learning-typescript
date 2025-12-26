@@ -1,6 +1,10 @@
-let user = {
-    name: "Vivek ",
-    age:23
+interface User{
+    name: string,
+    age: number
 }
 
-console.log(user)
+function sumOfAge( x: User , y: User) {
+    return x.age + y.age
+}
+
+console.log(sumOfAge({name: "john",age: 34},{name: "cena",age: 34}));
